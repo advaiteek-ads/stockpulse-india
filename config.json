@@ -1,0 +1,33 @@
+{
+    "api_keys": {
+        "newsapi": "86ab6113817d49e8a49a0686fa9b4a75",
+        "alphavantage": "E6X12W0NJ3LD3SR2"
+    },
+    "portfolio": [
+        {
+            "symbol": "RELIANCE",
+            "exchange": "NSE"
+        },
+        {
+            "symbol": "TCS",
+            "exchange": "NSE"
+        },
+        {
+            "symbol": "INFY",
+            "exchange": "NSE"
+        },
+        {
+            "symbol": "HDFCBANK",
+            "exchange": "NSE"
+        }
+    ],
+    "email": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "advaiteekoyande@gmail.com",
+        "sender_password": "xzfs kzxp tlop exik",
+        "recipient_email": "advaiteekoyande@gmail.com"
+    },
+    "delivery_time": "07:00",
+    "timezone": "Asia/Kolkata"
+}
